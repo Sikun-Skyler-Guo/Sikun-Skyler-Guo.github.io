@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-12T09:34:07.073Z",
+  "generatedAt": "2026-12-13T04:25:55.936Z",
   "rangeDays": 30,
   "siteUrl": "https://sikun-skyler-guo.github.io",
   "dashboardUrl": "https://sikunskylerguo.goatcounter.com/",
+  "locationStatsPage": "locations",
   "topLocations": [
     {
       "name": "United States"
@@ -21,9 +22,6 @@
     },
     {
       "name": "Brazil"
-    },
-    {
-      "name": "Canada"
     },
     {
       "name": "South Korea"
