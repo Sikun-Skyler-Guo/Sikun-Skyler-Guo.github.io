@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:05:04.312Z",
+  "generatedAt": "2026-12-19T21:18:21.770Z",
   "rangeDays": 30,
   "siteUrl": "https://sikun-skyler-guo.github.io",
   "dashboardUrl": "https://sikunskylerguo.goatcounter.com/",
@@ -18,10 +18,16 @@
       "name": "Hong Kong"
     },
     {
+      "name": "Brunei"
+    },
+    {
       "name": "Brazil"
     },
     {
-      "name": "South Korea"
+      "name": "Canada"
+    },
+    {
+      "name": "Switzerland"
     }
   ]
 }
