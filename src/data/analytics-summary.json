@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-27T22:16:09.383Z",
+  "generatedAt": "2026-12-28T06:33:26.564Z",
   "rangeDays": 30,
   "siteUrl": "https://sikun-skyler-guo.github.io",
   "dashboardUrl": "https://sikunskylerguo.goatcounter.com/",
+  "locationStatsPage": "locations",
   "topLocations": [
     {
       "name": "United States"
@@ -11,13 +12,13 @@
       "name": "Australia"
     },
     {
-      "name": "China"
-    },
-    {
       "name": "Hong Kong"
     },
     {
       "name": "Netherlands"
+    },
+    {
+      "name": "China"
     },
     {
       "name": "Brunei"
