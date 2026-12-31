@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:46:02.190Z",
+  "generatedAt": "2026-12-31T06:21:49.467Z",
   "rangeDays": 30,
   "siteUrl": "https://sikun-skyler-guo.github.io",
   "dashboardUrl": "https://sikunskylerguo.goatcounter.com/",
@@ -18,9 +18,6 @@
       "name": "Netherlands"
     },
     {
-      "name": "China"
-    },
-    {
       "name": "Brunei"
     },
     {
@@ -28,6 +25,9 @@
     },
     {
       "name": "Switzerland"
+    },
+    {
+      "name": "China"
     }
   ]
 }
