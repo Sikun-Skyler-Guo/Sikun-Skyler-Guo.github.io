@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2027-01-01T19:52:25.294Z",
+  "generatedAt": "2027-01-02T06:15:12.781Z",
   "rangeDays": 30,
   "siteUrl": "https://sikun-skyler-guo.github.io",
   "dashboardUrl": "https://sikunskylerguo.goatcounter.com/",
+  "locationStatsPage": "locations",
   "topLocations": [
     {
       "name": "United States"
